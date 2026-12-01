@@ -20,5 +20,30 @@ public class Main {
                 System.err.printf("Erro ao processar TESTE-%02d.txt: %s%n", numeroTeste, e.getMessage());
             }
         }
+
+        exibirAvestruz();
+    }
+
+    private static void exibirAvestruz() {
+        System.out.println("""
+
+                            .-""\""-.
+                      _..--'        '-.
+                    .'  .-'   .--.     '.
+                   (   (     (    )      \\
+                    '-. '-.   '--'    _   \\
+                       '--.'---------' \\   \\
+                            \\  \\        \\   \\
+                             \\  \\        \\   \\
+                             /  /         |   |
+                            /  /          |   |
+                          _/ _/_        .'|   |'.
+                    _____(__/__/_______/  |   |  \\_____
+                           . . .   . .   . . .   . .
+
+                       [ ALGORITMO DO AVESTRUZ ATIVADO ]
+                 Impasses detectados e salvos nos arquivos!
+                 (Para resolver... finja que nao viu nada!)
+                """);
     }
 }
